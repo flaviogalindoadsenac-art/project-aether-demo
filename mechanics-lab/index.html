@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#101713">
+  <title>Project Aether — Laboratório de Mecânicas</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.171.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.171.0/examples/jsm/"}}</script>
+</head>
+<body>
+  <main id="stage" aria-label="Mundo de teste do Project Aether"></main>
+  <header class="topbar">
+    <div class="brand">PROJECT <strong>AETHER</strong><small>LABORATÓRIO DE MECÂNICAS · V0.1</small></div>
+    <div class="vitals">
+      <div class="meter"><label>VIDA <span id="hpText">100 / 100</span></label><div class="track"><i id="hpFill" class="health"></i></div></div>
+      <div class="meter"><label>ENERGIA <span id="energyText">100 / 100</span></label><div class="track"><i id="energyFill" class="energy"></i></div></div>
+    </div>
+    <button id="pauseBtn" class="iconButton" aria-label="Pausar">Ⅱ</button>
+  </header>
+  <section class="targetPanel" aria-live="polite">
+    <div class="targetName">GUARDIÃO CORROMPIDO <span id="enemyState">À ESPERA</span></div>
+    <div class="track"><i id="enemyFill" class="enemyHealth"></i></div>
+  </section>
+  <aside id="combatLog" class="combatLog" aria-live="polite">
+    <strong>REGISTRO DE COMBATE</strong>
+    <ol id="logEntries"><li>Entre no vale e aproxime-se do guardião.</li></ol>
+  </aside>
+  <div class="controls">
+    <div id="joystick" class="joystick" aria-label="Controle de movimento"><div id="knob" class="knob"></div></div>
+    <div class="actionGroup">
+      <button id="dodgeBtn" class="action dodge">ESQUIVA</button>
+      <button id="auraBtn" class="action aura">AURA<br><small>ÍGNEA</small></button>
+      <button id="attackBtn" class="action attack">ATACAR</button>
+    </div>
+  </div>
+  <section id="startScreen" class="screen">
+    <div class="screenCard">
+      <p class="eyebrow">PROJECT AETHER · TESTE PRIVADO</p>
+      <h1>Vale das Cinzas</h1>
+      <p>Uma prova isolada de combate em tempo real: movimentação, esquiva, inimigo com preparação de ataque e Aura Ígnea com dano contínuo.</p>
+      <ul><li>Movimente-se e aproxime-se do guardião.</li><li>Toque em <b>ATACAR</b> para golpes corpo a corpo.</li><li>Use <b>ESQUIVA</b> para evitar o golpe anunciado.</li><li>A <b>AURA ÍGNEA</b> consome energia, causa impacto e queimadura.</li></ul>
+      <button id="enterBtn" class="primary">ENTRAR NO VALE</button>
+      <p class="footnote">Recomendado: celular na horizontal. No computador: WASD/setas, Espaço, Shift e Q.</p>
+    </div>
+  </section>
+  <section id="pauseScreen" class="screen hidden">
+    <div class="screenCard compact"><p class="eyebrow">PROJECT AETHER</p><h2>Jornada pausada</h2><button id="resumeBtn" class="primary">CONTINUAR</button></div>
+  </section>
+  <div id="loadingNote" class="loadingNote">Preparando o vale…</div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
