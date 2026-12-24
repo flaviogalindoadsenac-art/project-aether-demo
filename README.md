@@ -26,3 +26,9 @@ Phaser 4.3.0, carregado pela CDN jsDelivr. A conexão com a internet é necessá
 
 ## Projeto
 O Project Aether é um RPG de ação isométrico de fantasia em desenvolvimento. Esta demonstração não representa o jogo final nem contém a documentação interna do repositório privado.
+
+
+## Controle móvel — correção de movimento
+- Joystick analógico com captura de ponteiro e atualização também no próprio controle.
+- Setas direcionais auxiliares para pressionar e segurar, como alternativa ao arrasto.
+- Movimento diagonal normalizado e liberação do movimento ao soltar o toque ou perder foco.
