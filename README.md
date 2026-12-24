@@ -34,8 +34,10 @@ O Project Aether é um RPG de ação isométrico de fantasia em desenvolvimento.
 - Movimento diagonal normalizado e liberação do movimento ao soltar o toque ou perder foco.
 
 
-## Correção Alpha 0.4 — controle e sprite
+## Correção Alpha 0.5 — controle e sprite
 - Corrigido o caminho do sprite do protagonista para cada estrutura de repositório.
 - Adicionado toque no terreno para caminhar até o ponto selecionado, como alternativa ao joystick.
 - O joystick analógico e as setas continuam disponíveis.
 - A demonstração pública inclui o arquivo PNG do protagonista em `assets/ninja_blue.png`.
+
+- Inimigos agora usam sprites animados de zumbi do pacote 0x72 DungeonTileset II (CC0), em vez de formas geométricas.
