@@ -30,5 +30,7 @@ test('enemy strike distinguishes hit, dodge and miss', () => {
 
 test('burn tick retains partial elapsed time and emits damage each second', () => {
   assert.deepEqual(resolveBurnTick({ elapsed: .6 }), { damage: 0, remainder: .6 });
-  assert.deepEqual(resolveBurnTick({ elapsed: 1.4 }), { damage: 5, remainder: .4 });
+  const tick = resolveBurnTick({ elapsed: 1.4 });
+  assert.equal(tick.damage, 5);
+  assert.ok(Math.abs(tick.remainder - .4) < 1e-9);
 });
