@@ -1,0 +1,28 @@
+# Project Aether — demonstração pública
+
+Esta é uma publicação seletiva da demonstração web do **Project Aether — Open World ARPG**. O repositório principal de desenvolvimento permanece privado. Este espaço contém apenas os arquivos necessários para executar a prévia pública.
+
+## Como jogar
+1. Abra a página publicada pelo GitHub Pages.
+2. Crie seu personagem e selecione classe e aparência.
+3. Pressione **ENTRAR NO MUNDO**.
+
+### Controles
+- **Computador:** WASD ou setas para mover; Espaço para atacar; Q para Aura; E perto do portal; P ou Esc para pausar.
+- **Celular:** joystick virtual à esquerda; botões Atacar e Aura à direita.
+
+## O que está nesta prévia
+- Criação experimental de personagem.
+- Cenário isométrico 2D com ruínas e portal cenográfico.
+- Movimento, criaturas hostis e combate em tempo real.
+- HP, XP, níveis e pulso de Aura experimental.
+- Interface responsiva para celular e computador.
+
+## Limites conhecidos
+Esta é uma Alpha experimental. Arte, animações e sistemas são provisórios. O portal ainda não conecta regiões; a Aura ainda não representa o sistema completo planejado. Não há salvamento, contas, servidor ou multiplayer. Testes em diferentes dispositivos e navegadores continuam pendentes.
+
+## Tecnologia
+Phaser 4.3.0, carregado pela CDN jsDelivr. A conexão com a internet é necessária para carregar a biblioteca.
+
+## Projeto
+O Project Aether é um RPG de ação isométrico de fantasia em desenvolvimento. Esta demonstração não representa o jogo final nem contém a documentação interna do repositório privado.
