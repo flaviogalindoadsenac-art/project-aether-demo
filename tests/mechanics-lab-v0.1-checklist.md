@@ -1,6 +1,6 @@
 # Checklist — Laboratório de Mecânicas v0.1
 
-Estado: **implementado em branch isolada; verificações estáticas e regras puras verificadas; navegador e aparelho pendentes**.
+Estado: **publicado no GitHub Pages; CI aprovada (5/5); navegador e aparelho pendentes**.
 
 ## Entrada e estabilidade
 - [ ] Tela inicial abre e o botão ENTRAR NO VALE inicia a simulação.
