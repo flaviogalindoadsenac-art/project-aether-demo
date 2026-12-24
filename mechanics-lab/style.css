@@ -43,3 +43,14 @@ button{font:800 11px Arial,sans-serif;letter-spacing:.07em;color:#fff2d5;border:
 .loadingNote{position:fixed;z-index:2;top:124px;left:50%;transform:translateX(-50%);padding:6px 9px;border-radius:6px;background:#101812b8;color:#e1d8bd;font-size:9px;pointer-events:none}
 @media(max-width:650px){.brand{padding:7px 8px;font-size:10px;letter-spacing:1px}.brand small{font-size:7px}.vitals{gap:7px;padding:7px}.meter label{font-size:8px}.targetPanel{top:68px}.combatLog{width:min(190px,39vw);padding:7px 8px}.combatLog ol{font-size:9px}.joystick{width:112px;height:112px}.knob{left:32px;top:32px}.action{width:58px;height:56px;font-size:8px}.attack{width:68px;height:64px}}
 @media(orientation:portrait) and (max-width:700px){.screenCard{padding:18px}.combatLog{bottom:calc(130px + env(safe-area-inset-bottom));width:min(245px,68vw)}.controls{bottom:calc(8px + env(safe-area-inset-bottom))}.joystick{width:104px;height:104px}.knob{left:28px;top:28px}.action{width:60px;height:56px}.attack{width:68px;height:62px}}
+
+/* Progressão e inventário compacto */
+.xpMeter{flex:1.15}
+.xp{background:linear-gradient(90deg,#b99b58,#f0d28b)}
+.xpMeter small{display:block;margin-top:4px;color:#d9c58e;font-size:8px;letter-spacing:.04em;white-space:nowrap}
+.vitals{align-items:center}
+@media(max-width:650px){.xpMeter{max-width:29vw}.xpMeter small{font-size:7px}.vitals{gap:5px}}
+
+/* Leitura compacta dos materiais e do nome da criatura */
+.xpMeter small{font-size:7px;letter-spacing:0}
+.targetName b{font-weight:800;letter-spacing:.12em;color:#f3d99c}
