@@ -27,6 +27,6 @@ jobs:
         with:
           node-version: 20
       - name: Verificar sintaxe do protótipo
-        run: node --check mechanics-lab/main.js
+        run: node --input-type=module --check < mechanics-lab/main.js
       - name: Executar testes das regras de combate
         run: node --test tests/mechanics-lab-rules.test.mjs
