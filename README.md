@@ -8,7 +8,12 @@ Esta é uma publicação seletiva da demonstração web do **Project Aether — 
 - [Checklist de testes](./tests/mechanics-lab-v0.1-checklist.md) — o que validar no navegador e no celular.
 - Esta versão é experimental; valores de dano e recarga são parâmetros de teste. Testes físicos no Galaxy A15 ainda são necessários.
 
-## Experimento 3D oblíquo\n\n- [Abrir prova 3D no navegador](./three-preview/) — laboratório visual separado, com câmera 3D elevada, modelos CC0 e controles móveis.\n- A Alpha Phaser anterior continua disponível na página inicial.\n\n## Como jogar
+## Experimento 3D oblíquo
+
+- [Abrir prova 3D no navegador](./three-preview/) — laboratório visual separado, com câmera 3D elevada, modelos CC0 e controles móveis.
+- A Alpha Phaser anterior continua disponível na página inicial.
+
+## Como jogar
 1. Abra a página publicada pelo GitHub Pages.
 2. Crie seu personagem e selecione classe e aparência.
 3. Pressione **ENTRAR NO MUNDO**.
