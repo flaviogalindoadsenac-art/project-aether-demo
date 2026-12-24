@@ -2,6 +2,12 @@
 
 Esta é uma publicação seletiva da demonstração web do **Project Aether — Open World ARPG**. O repositório principal de desenvolvimento permanece privado. Este espaço contém apenas os arquivos necessários para executar a prévia pública.
 
+## Nova prévia de combate — laboratório v0.1
+
+- [**ABRIR LABORATÓRIO DE COMBATE**](./mechanics-lab/) — nova fatia de teste com ataque que causa dano, inimigo com telegráfico e golpe, esquiva e Aura Ígnea funcional.
+- [Checklist de testes](./tests/mechanics-lab-v0.1-checklist.md) — o que validar no navegador e no celular.
+- Esta versão é experimental; valores de dano e recarga são parâmetros de teste. Testes físicos no Galaxy A15 ainda são necessários.
+
 ## Experimento 3D oblíquo\n\n- [Abrir prova 3D no navegador](./three-preview/) — laboratório visual separado, com câmera 3D elevada, modelos CC0 e controles móveis.\n- A Alpha Phaser anterior continua disponível na página inicial.\n\n## Como jogar
 1. Abra a página publicada pelo GitHub Pages.
 2. Crie seu personagem e selecione classe e aparência.

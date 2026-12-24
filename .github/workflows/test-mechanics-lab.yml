@@ -1,0 +1,32 @@
+name: Testar laboratório de mecânicas
+
+on:
+  pull_request:
+    paths:
+      - "mechanics-lab/**"
+      - "tests/mechanics-lab-rules.test.mjs"
+      - ".github/workflows/test-mechanics-lab.yml"
+  push:
+    branches: [main]
+    paths:
+      - "mechanics-lab/**"
+      - "tests/mechanics-lab-rules.test.mjs"
+      - ".github/workflows/test-mechanics-lab.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  combat-rules:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar código
+        uses: actions/checkout@v4
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Verificar sintaxe do protótipo
+        run: node --input-type=module --check < mechanics-lab/main.js
+      - name: Executar testes das regras de combate
+        run: node --test tests/mechanics-lab-rules.test.mjs

@@ -1,0 +1,45 @@
+:root{color-scheme:dark;--gold:#cdb477;--panel:#111a16eF;--line:#89947b;--text:#f1ead9;--muted:#bac2b4}
+*{box-sizing:border-box}
+html,body,#stage{margin:0;width:100%;height:100%;overflow:hidden;background:#172019;color:var(--text);font-family:Arial,sans-serif;touch-action:none;user-select:none}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+button{font:800 11px Arial,sans-serif;letter-spacing:.07em;color:#fff2d5;border:1px solid #a9a07e;border-radius:12px;background:#29362e;box-shadow:0 5px 18px #0008;touch-action:none}
+.topbar{position:fixed;z-index:3;top:env(safe-area-inset-top);left:0;right:0;display:flex;align-items:flex-start;gap:9px;padding:10px;pointer-events:none}
+.brand,.vitals,.iconButton,.targetPanel,.combatLog{background:var(--panel);border:1px solid #82907888;border-radius:9px;box-shadow:0 4px 18px #0007}
+.brand{padding:8px 10px;color:#d4bd82;font:12px Georgia,serif;letter-spacing:2px;white-space:nowrap}
+.brand strong{color:#fff0d0}.brand small{display:block;margin-top:4px;color:#bdc6b4;font:9px Arial,sans-serif;letter-spacing:1px}
+.vitals{display:flex;gap:12px;flex:1;padding:8px 10px;min-width:0}
+.meter{flex:1;min-width:0}.meter label{display:flex;justify-content:space-between;gap:5px;margin-bottom:5px;color:#d8d5c6;font-size:9px;letter-spacing:.07em}
+.track{height:7px;border-radius:8px;background:#39433b;overflow:hidden}.track i{display:block;height:100%;width:100%;transition:width .12s}
+.health{background:#bd5d58}.energy{background:#6cacc0}.enemyHealth{background:#bd6554}
+.iconButton{pointer-events:auto;width:38px;height:38px;font-size:17px}
+.targetPanel{position:fixed;z-index:2;top:76px;left:50%;transform:translateX(-50%);width:min(280px,55vw);padding:8px 10px}
+.targetName{display:flex;justify-content:space-between;gap:6px;margin-bottom:6px;font-size:9px;letter-spacing:.08em;color:#f1e3c3}
+.targetName span{color:#d6b977;font-size:8px}
+.combatLog{position:fixed;z-index:2;left:10px;bottom:calc(12px + env(safe-area-inset-bottom));width:min(265px,36vw);padding:9px 11px;pointer-events:none}
+.combatLog strong{font-size:8px;letter-spacing:.14em;color:#d5bd83}
+.combatLog ol{margin:5px 0 0;padding-left:16px;color:#e2e0d4;font:10px/1.45 Arial,sans-serif}
+.combatLog li{margin:2px 0}.combatLog li:first-child{color:#fff0c9}
+.controls{position:fixed;z-index:4;left:0;right:0;bottom:calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:end;padding:0 14px;pointer-events:none}
+.joystick{width:126px;height:126px;border:2px solid #d7d5ba88;border-radius:50%;background:#17231cae;position:relative;pointer-events:auto;touch-action:none}
+.knob{position:absolute;left:38px;top:38px;width:48px;height:48px;border-radius:50%;background:#d5b66ccc;border:2px solid #f6e4b2;pointer-events:none}
+.actionGroup{display:flex;gap:8px;align-items:end;pointer-events:auto}
+.action{width:67px;height:62px;padding:5px 3px;font-size:9px}
+.action small{font-size:8px;color:#f0d79c}
+.attack{width:78px;height:70px;background:#59332e;border-color:#c9856d}
+.aura{background:#24464a;border-color:#83c0bd}
+.dodge{background:#303c4a;border-color:#9aadc0}
+.action:active,.primary:active{transform:scale(.96);filter:brightness(1.2)}
+.screen{position:fixed;z-index:10;inset:0;display:grid;place-items:center;padding:18px;background:#07100cdb;overflow:auto}
+.screen.hidden{display:none!important}
+.screenCard{width:min(510px,100%);max-height:94%;overflow:auto;padding:24px;background:linear-gradient(145deg,#29392e,#121b16);border:1px solid #929d80;border-radius:17px;box-shadow:0 20px 80px #000b}
+.eyebrow{margin:0;color:#d6bd7c;font-size:10px;letter-spacing:.2em}
+.screenCard h1{margin:10px 0;color:#f4e8ce;font:clamp(30px,7vw,46px) Georgia,serif}
+.screenCard h2{margin:10px 0 20px;font:28px Georgia,serif}
+.screenCard p:not(.eyebrow):not(.footnote){color:#cbd3c5;font-size:13px;line-height:1.55}
+.screenCard ul{padding-left:19px;color:#e4e2d6;font-size:12px;line-height:1.7}
+.primary{width:100%;min-height:48px;margin-top:12px;background:linear-gradient(#76613a,#554426);border-color:#d4bd82}
+.footnote{margin:12px 0 0;color:#aeb8a8;font-size:10px;line-height:1.4}
+.compact{text-align:center;width:min(330px,100%)}
+.loadingNote{position:fixed;z-index:2;top:124px;left:50%;transform:translateX(-50%);padding:6px 9px;border-radius:6px;background:#101812b8;color:#e1d8bd;font-size:9px;pointer-events:none}
+@media(max-width:650px){.brand{padding:7px 8px;font-size:10px;letter-spacing:1px}.brand small{font-size:7px}.vitals{gap:7px;padding:7px}.meter label{font-size:8px}.targetPanel{top:68px}.combatLog{width:min(190px,39vw);padding:7px 8px}.combatLog ol{font-size:9px}.joystick{width:112px;height:112px}.knob{left:32px;top:32px}.action{width:58px;height:56px;font-size:8px}.attack{width:68px;height:64px}}
+@media(orientation:portrait) and (max-width:700px){.screenCard{padding:18px}.combatLog{bottom:calc(130px + env(safe-area-inset-bottom));width:min(245px,68vw)}.controls{bottom:calc(8px + env(safe-area-inset-bottom))}.joystick{width:104px;height:104px}.knob{left:28px;top:28px}.action{width:60px;height:56px}.attack{width:68px;height:62px}}
