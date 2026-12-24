@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { resolveMelee, resolveAuraActivation, resolveEnemyStrike, resolveBurnTick } from '../game/mechanics-lab/combat-rules.mjs';
+import { resolveMelee, resolveAuraActivation, resolveEnemyStrike, resolveBurnTick } from '../mechanics-lab/combat-rules.mjs';
 
 test('melee only hits inside range and facing arc', () => {
   assert.equal(resolveMelee({ distance: 2, facingDot: .8 }).hit, true);
