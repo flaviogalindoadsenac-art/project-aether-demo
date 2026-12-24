@@ -13,13 +13,13 @@ Esta é uma publicação seletiva da demonstração web do **Project Aether — 
 
 ## O que está nesta prévia
 - Criação experimental de personagem.
-- Cenário isométrico 2D com ruínas e portal cenográfico.
-- Movimento, criaturas hostis e combate em tempo real.
+- Cenário isométrico 2D com ruínas e duas áreas ligadas por portais funcionais.
+- Movimento, criaturas hostis, combate em tempo real e travessia entre Ruínas Esquecidas e Vale Sombrio.
 - HP, XP, níveis e pulso de Aura experimental.
 - Interface responsiva para celular e computador.
 
 ## Limites conhecidos
-Esta é uma Alpha experimental. Arte, animações e sistemas são provisórios. O portal ainda não conecta regiões; a Aura ainda não representa o sistema completo planejado. Não há salvamento, contas, servidor ou multiplayer. Testes em diferentes dispositivos e navegadores continuam pendentes.
+Esta é uma Alpha experimental. Arte, animações e sistemas são provisórios. A travessia entre duas áreas já funciona nesta versão experimental; a Aura ainda não representa o sistema completo planejado. Não há salvamento, contas, servidor ou multiplayer. Testes em diferentes dispositivos e navegadores continuam pendentes.
 
 ## Tecnologia
 Phaser 4.3.0, carregado pela CDN jsDelivr. A conexão com a internet é necessária para carregar a biblioteca.
