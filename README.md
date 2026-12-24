@@ -9,7 +9,7 @@ Esta é uma publicação seletiva da demonstração web do **Project Aether — 
 
 ### Controles
 - **Computador:** WASD ou setas para mover; Espaço para atacar; Q para Aura; E perto do portal; P ou Esc para pausar.
-- **Celular:** joystick virtual à esquerda; botões Atacar e Aura à direita.
+- **Celular:** joystick virtual à esquerda; botões Atacar, Aura e Usar à direita. Use Usar perto de um portal para atravessar.
 
 ## O que está nesta prévia
 - Criação experimental de personagem.
