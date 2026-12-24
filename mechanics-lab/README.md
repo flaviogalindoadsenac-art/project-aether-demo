@@ -1,9 +1,9 @@
 # Laboratório de Mecânicas — Project Aether v0.1
 
-Protótipo privado e isolado para validar o núcleo de combate antes de qualquer reconstrução da demonstração pública.
+Prévia pública isolada para validar o núcleo de combate antes de qualquer reconstrução maior da demonstração.
 
 ## Executar
-Abra `index.html` por um servidor HTTP estático (por exemplo, GitHub Pages de prévia privada não está disponível em repositórios privados no plano gratuito; use servidor local como `python -m http.server` ou Live Server). O protótipo importa Three.js 0.171.0 por jsDelivr; portanto, é necessária conexão à internet para carregar o motor. Os modelos GLTF são opcionais: se falharem, os personagens provisórios são usados.
+A prévia está publicada em https://flaviogalindoadsenac-art.github.io/project-aether-demo/mechanics-lab/. Para executar localmente, abra `index.html` por um servidor HTTP estático, como `python -m http.server`. O protótipo importa Three.js 0.171.0 por jsDelivr; portanto, é necessária conexão à internet para carregar o motor. Os modelos GLTF são opcionais: se falharem, os personagens provisórios são usados.
 
 ## Controles
 - Celular: joystick à esquerda; botões de esquiva, Aura Ígnea e ataque à direita.
@@ -23,5 +23,5 @@ Abra `index.html` por um servidor HTTP estático (por exemplo, GitHub Pages de p
 - Valores de dano, alcance, custos e tempos são parâmetros experimentais, não balanceamento final.
 - Modelos externos são opcionais e dependem de conexão; formas provisórias mantêm o teste jogável se falharem.
 - Sem progressão persistente, inventário, árvore de maestria, multiplayer ou salvamento.
-- Ainda não validado em navegador real nem no Galaxy A15. O carregamento de modelos externos e desempenho precisam de teste prático.
+- A publicação foi concluída e a CI passou; ainda não foi validado em navegador real nem no Galaxy A15. O carregamento de modelos externos e desempenho precisam de teste prático.
 - Não é uma nova demonstração pública nem uma versão de produção.
