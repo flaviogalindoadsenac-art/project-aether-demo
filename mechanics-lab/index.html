@@ -11,15 +11,16 @@
 <body>
   <main id="stage" aria-label="Mundo de teste do Project Aether"></main>
   <header class="topbar">
-    <div class="brand">PROJECT <strong>AETHER</strong><small>LABORATÓRIO DE MECÂNICAS · V0.1</small></div>
+    <div class="brand">PROJECT <strong>AETHER</strong><small>LABORATÓRIO DE MECÂNICAS · V0.3</small></div>
     <div class="vitals">
       <div class="meter"><label>VIDA <span id="hpText">100 / 100</span></label><div class="track"><i id="hpFill" class="health"></i></div></div>
       <div class="meter"><label>ENERGIA <span id="energyText">100 / 100</span></label><div class="track"><i id="energyFill" class="energy"></i></div></div>
+      <div class="meter xpMeter"><label><span id="levelText">NÍVEL 1</span><span id="xpText">0 / 100 XP</span></label><div class="track"><i id="xpFill" class="xp"></i></div><small id="lootText">SUC 0 · ESC 0 · PRS 0 · MIN 0</small></div>
     </div>
     <button id="pauseBtn" class="iconButton" aria-label="Pausar">Ⅱ</button>
   </header>
   <section class="targetPanel" aria-live="polite">
-    <div class="targetName">GUARDIÃO CORROMPIDO <span id="enemyState">À ESPERA</span></div>
+    <div class="targetName"><b id="targetName">GOBLIN</b> <span id="enemyState">À ESPERA</span></div>
     <div class="track"><i id="enemyFill" class="enemyHealth"></i></div>
   </section>
   <aside id="combatLog" class="combatLog" aria-live="polite">
@@ -36,12 +37,12 @@
   </div>
   <section id="startScreen" class="screen">
     <div class="screenCard">
-      <p class="eyebrow">PROJECT AETHER · PRÉVIA PÚBLICA</p>
+      <p class="eyebrow">PROJECT AETHER · PRÉVIA EXPERIMENTAL</p>
       <h1>Vale das Cinzas</h1>
-      <p>Uma prova isolada de combate em tempo real: movimentação, esquiva, inimigo com preparação de ataque e Aura Ígnea com dano contínuo.</p>
-      <ul><li>Movimente-se e aproxime-se do guardião.</li><li>Toque em <b>ATACAR</b> para golpes corpo a corpo.</li><li>Use <b>ESQUIVA</b> para evitar o golpe anunciado.</li><li>A <b>AURA ÍGNEA</b> consome energia, causa impacto e queimadura.</li></ul>
+      <p>Uma prova de combate e progressão em um vale vivo: enfrente criaturas menores, ganhe experiência e recolha materiais de Goblins e Kobolds.</p>
+      <ul><li>Explore o vale e enfrente Goblins e Kobolds de nível inicial.</li><li>Toque em <b>ATACAR</b> para golpes corpo a corpo.</li><li>Use <b>ESQUIVA</b> para evitar o golpe anunciado.</li><li>A <b>AURA ÍGNEA</b> consome energia, causa impacto e queimadura.</li><li>Cada Goblin ou Kobold concede 10–15 XP e deixa materiais próprios no chão.</li></ul>
       <button id="enterBtn" class="primary">ENTRAR NO VALE</button>
-      <p class="footnote">Recomendado: celular na horizontal. No computador: WASD/setas, Espaço, Shift e Q.</p>
+      <p class="footnote">Recomendado: celular na horizontal. XP e recursos são experimentais; caminhe sobre os itens para recolhê-los. No computador: WASD/setas, Espaço, Shift e Q.</p>
     </div>
   </section>
   <section id="pauseScreen" class="screen hidden">
